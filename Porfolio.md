@@ -118,7 +118,7 @@ https://youtu.be/Yv1ZAdFZ-fQ
 
 
 <br>
-Sharing the same script for iOS and Android _(video coming up soon)_
+Sharing the same script for iOS and Android  (video coming up soon)
 
 
 <br><br><br>
