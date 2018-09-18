@@ -111,6 +111,7 @@ Ground up of Software QA testing - Test documents to testing and automation (1/2
 https://youtu.be/AmiNlwON0e8
 
 <br>
+
 Ground up of Software QA testing - Design Patterns of test script (2/2)
 
 https://youtu.be/Yv1ZAdFZ-fQ
