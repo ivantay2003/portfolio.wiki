@@ -25,6 +25,7 @@ https://youtu.be/6jrwvvMJVsM
 Selenium Automation : Converting to BDD
 
 https://youtu.be/Y-05jpO_fS8
+
 <br>
 
 
@@ -116,11 +117,11 @@ https://youtu.be/Yv1ZAdFZ-fQ
 
 
 <br>
-Sharing the same script for iOS and Android (video coming up soon)
+Sharing the same script for iOS and Android _(video coming up soon)_
 
 
 <br><br><br>
-Testing NodeJS using Mocha / Chai (video coming up soon)
+Testing NodeJS using Mocha / Chai _(video coming up soon)_
 
 <br><br><br>
 # Development prototypes done by Ivan (iOS / NodeJS)
