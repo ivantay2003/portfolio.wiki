@@ -8,12 +8,14 @@ https://youtu.be/LulvLdfRN2w
 
 
 <br>
+
 Running Appium in Robot Framework
 
 https://youtu.be/vhB7ygreVIY
 
 
 <br>
+
 Selenium Automation : Page convert to POM
 
 https://youtu.be/6jrwvvMJVsM
@@ -65,7 +67,7 @@ Mobile automation android (6/10) - Converting the script to BDD
 https://youtu.be/G7AZob3nkW0
 
 
-<br><br>
+<br>
 
 Mobile automation iOS (7/10) - Setting up iOS
 
@@ -114,8 +116,25 @@ https://youtu.be/Yv1ZAdFZ-fQ
 
 
 <br>
-Sharing the same script for iOS and Android (coming up)
+Sharing the same script for iOS and Android (video coming up soon)
 
 
 <br><br><br>
-Testing NodeJS using Mocha / Chai (coming up)
+Testing NodeJS using Mocha / Chai (video coming up soon)
+
+<br><br><br>
+# Development prototypes done by Ivan (iOS / NodeJS)
+
+<br><br>
+Basic Food Recognition on iOS (using CoreML)
+
+https://youtu.be/YZNfuj0NmE8
+
+<br>
+Flower image Recognize iOS app (using CoreML)
+
+https://youtu.be/AtiX63PanCc
+
+<br>
+Weather / Location Services (using NodeJS)
+ 
