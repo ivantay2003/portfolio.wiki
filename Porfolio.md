@@ -143,7 +143,7 @@ Inspiration Quotes iOS (pending Apple Store approval)
 
 <br>
 
-Bitcoin Currency Tracker iOS
+Bitcoin Currency Tracker iOS (pending Apple Store approval)
 
 <br>
 
