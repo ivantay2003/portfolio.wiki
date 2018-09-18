@@ -1,5 +1,6 @@
 # Automation video contents developed by Ivan
 
+
 Robot Framework for Web Automation (Selenium)
 
 https://youtu.be/LulvLdfRN2w
@@ -10,6 +11,7 @@ https://youtu.be/LulvLdfRN2w
 Running Appium in Robot Framework
 
 https://youtu.be/vhB7ygreVIY
+
 
 <br>
 Selenium Automation : Page convert to POM
@@ -22,3 +24,93 @@ Selenium Automation : Converting to BDD
 
 https://youtu.be/Y-05jpO_fS8
 <br>
+
+Mobile automation android (1/10) - Introduction
+
+https://youtu.be/NPgrnLyRMAw
+
+<br>
+
+Mobile automation android (2/10) - Setting up project in Eclipse
+
+https://youtu.be/NPgrnLyRMAw
+
+<br>
+
+
+Mobile automation android (3/10) - Desired Capabilities
+
+https://youtu.be/5fycNbBE1TU
+
+<br>
+
+Mobile automation android (4/10) - Finding Elements (Appium)
+
+https://youtu.be/QQUPVFUJnKc
+
+<br>
+
+Mobile automation android (5/10) - Getting into POM
+
+https://youtu.be/rYc3AlRzcNM
+
+<br>
+
+Mobile automation android (6/10) - Converting the script to BDD
+
+https://youtu.be/G7AZob3nkW0
+
+<br>
+
+Mobile automation iOS (7/10) - Setting up iOS
+
+https://youtu.be/3pcQVMtT6k8
+
+<br>
+
+Mobile automation iOS (8/10) - Desired Capabilities
+
+https://youtu.be/zggIYnGLUKw
+
+<br>
+
+Mobile automation iOS (9/10) - Finding Elements in iOS
+
+https://youtu.be/9XRvPiRrNGc
+
+<br>
+
+Mobile automation (10/10) - Hybrid automation for iOS and Android
+
+https://youtu.be/fhSfEMDtfxY
+
+<br>
+
+Android automation : Shopback demo - purchasing an item and verifying the price
+
+https://youtu.be/wmIkXPgLcKo
+
+<br>
+
+API backend testing with mobile (iOS / Android)
+
+https://youtu.be/dDhlrmuI_H0
+
+<br>
+
+Ground up of Software QA testing - Test documents to testing and automation (1/2)
+
+https://youtu.be/AmiNlwON0e8
+
+<br>
+Ground up of Software QA testing - Design Patterns of test script (2/2)
+
+https://youtu.be/Yv1ZAdFZ-fQ
+
+
+<br>
+Sharing the same script for iOS and Android (coming up)
+
+
+<br><br><br>
+Testing NodeJS using Mocha / Chai (coming up)
