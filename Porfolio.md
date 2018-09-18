@@ -25,11 +25,14 @@ Selenium Automation : Converting to BDD
 https://youtu.be/Y-05jpO_fS8
 <br>
 
+
 Mobile automation android (1/10) - Introduction
 
 https://youtu.be/NPgrnLyRMAw
 
+
 <br>
+
 
 Mobile automation android (2/10) - Setting up project in Eclipse
 
@@ -43,6 +46,7 @@ Mobile automation android (3/10) - Desired Capabilities
 https://youtu.be/5fycNbBE1TU
 
 <br>
+
 
 Mobile automation android (4/10) - Finding Elements (Appium)
 
@@ -60,7 +64,8 @@ Mobile automation android (6/10) - Converting the script to BDD
 
 https://youtu.be/G7AZob3nkW0
 
-<br>
+
+<br><br>
 
 Mobile automation iOS (7/10) - Setting up iOS
 
