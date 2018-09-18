@@ -137,5 +137,11 @@ Flower image Recognize iOS app (using CoreML)
 https://youtu.be/AtiX63PanCc
 
 <br>
+Inspiration Quotes iOS (pending Apple Store approval)
+
+<br>
+Bitcoin Currency Tracker iOS
+
+<br>
 Weather / Location Services (using NodeJS)
  
