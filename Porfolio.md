@@ -127,7 +127,7 @@ Sharing the same script for iOS and Android  (video coming up soon)
 Testing NodeJS using Mocha / Chai _(video coming up soon)_
 
 <br><br><br>
-# Development prototypes completed by Ivan (iOS / NodeJS)
+# Development projects completed by Ivan (iOS / NodeJS)
 
 <br><br>
 Basic Food Recognition on iOS (using CoreML)
