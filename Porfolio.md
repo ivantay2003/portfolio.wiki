@@ -160,4 +160,11 @@ Available parking lots in HDB apartments  (using NodeJS)
  
 https://youtu.be/SEcSss0oPCk
 
+<br>
+REST API for Weather Forecast
+
+Document : https://github.com/ivantay2003/rest-weather-api/wiki/Introduction
+
+Site : http://rest-weather-api.herokuapp.com
+
 
