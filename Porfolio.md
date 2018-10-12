@@ -162,7 +162,7 @@ https://youtu.be/SEcSss0oPCk
 
 <br>
 
-REST API for Weather Forecast
+REST API for Weather Forecast (using NodeJS)
 
 http://rest-weather-api.herokuapp.com
 
