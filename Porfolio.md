@@ -118,10 +118,17 @@ Ground up of Software QA testing - Design Patterns of test script (2/2)
 
 https://youtu.be/Yv1ZAdFZ-fQ
 
+
 <br>
 RESTful API introduction and testing with Postman 1/3  
 
 https://youtu.be/LXLp1OwN3RQ
+
+<br>
+RESTful API introduction and testing with mocha and chai 2/3  
+
+https://youtu.be/kw3pidDfu8M
+
 
 <br><br><br>
 # Development projects completed by Ivan (iOS / NodeJS)
