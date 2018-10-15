@@ -118,16 +118,17 @@ Ground up of Software QA testing - Design Patterns of test script (2/2)
 
 https://youtu.be/Yv1ZAdFZ-fQ
 
+<br>
+RESTful API introduction and testing with Postman 1/3  
+
+https://youtu.be/LXLp1OwN3RQ
+
+<br><br><br>
+# Development projects completed by Ivan (iOS / NodeJS)
 
 <br>
 Sharing the same script for iOS and Android  (video coming up soon)
 
-
-<br><br><br>
-Testing NodeJS using Mocha / Chai _(video coming up soon)_
-
-<br><br><br>
-# Development projects completed by Ivan (iOS / NodeJS)
 
 <br><br>
 Basic Food Recognition on iOS (using CoreML)
