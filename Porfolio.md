@@ -138,11 +138,13 @@ RESTful API introduction and testing with mocha and chai 3/3
 
 https://youtu.be/9r5je7hPrXs
 
+<br>
+Sharing the same script for iOS and Android  (video coming up soon)
+
 <br><br><br>
 # Development projects completed by Ivan (iOS / NodeJS)
 
-<br>
-Sharing the same script for iOS and Android  (video coming up soon)
+
 
 
 <br><br>
