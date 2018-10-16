@@ -3,7 +3,7 @@
 # Automation video contents developed by Ivan
 
 
-Robot Framework for Web Automation (Selenium)
+Web Automation - Robot Framework in Selenium
 
 https://youtu.be/LulvLdfRN2w
 
@@ -11,7 +11,7 @@ https://youtu.be/LulvLdfRN2w
 
 <br>
 
-Running Appium in Robot Framework
+Mobile Automation - Running Appium in Robot Framework
 
 https://youtu.be/vhB7ygreVIY
 
@@ -185,6 +185,6 @@ REST API for Weather Forecast (using NodeJS)
 http://rest-weather-api.herokuapp.com
 
 
-<br><br><br><br><br><br>
-Feel free to contact [Ivan](https://www.linkedin.com/in/ivantay/) for demo and services.
+<br><br><br><br>
+Feel free to contact me at [Linkedin](https://www.linkedin.com/in/ivantay/)
 
