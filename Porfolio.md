@@ -186,5 +186,5 @@ http://rest-weather-api.herokuapp.com
 
 
 <br><br><br><br>
-I can be contacted by [Linkedin](https://www.linkedin.com/in/ivantay/)
+I can be contacted by [Linkedin](https://www.linkedin.com/in/ivantay/) or Skype : tay.phones
 
