@@ -108,33 +108,33 @@ https://youtu.be/dDhlrmuI_H0
 
 <br>
 
-Ground up of Software QA testing - Test documents to testing and automation (1/2)
+Ground up of Software QA testing - Web Application Test documents to testing and automation (1/2)
 
 https://youtu.be/AmiNlwON0e8
 
 <br>
 
-Ground up of Software QA testing - Design Patterns of test script (2/2)
+Ground up of Software QA testing - Web Application Design Patterns of test script (2/2)
 
 https://youtu.be/Yv1ZAdFZ-fQ
 
 
 <br>
 
-RESTful API introduction and testing with Postman 1/3  
+RESTful API Basic introduction and testing with Postman 1/3  
 
 https://youtu.be/LXLp1OwN3RQ
 
 <br>
 
-RESTful API introduction and testing with mocha and chai 2/3  
+RESTful API Basic testing with mocha and chai 2/3  
 
 https://youtu.be/kw3pidDfu8M
 
 
 <br>
 
-RESTful API introduction and testing with mocha and chai 3/3  
+RESTful API Basic testing with mocha and chai 3/3  
 
 https://youtu.be/9r5je7hPrXs
 
@@ -184,4 +184,7 @@ REST API for Weather Forecast (using NodeJS)
 
 http://rest-weather-api.herokuapp.com
 
+
+<br><br><br><br><br><br>
+Feel free to contact [Ivan](https://www.linkedin.com/in/ivantay/) for demo and services.
 
