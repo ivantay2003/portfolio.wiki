@@ -186,5 +186,5 @@ http://rest-weather-api.herokuapp.com
 
 
 <br><br><br><br>
-Feel free to contact me at [Linkedin](https://www.linkedin.com/in/ivantay/)
+I can be contacted by [Linkedin](https://www.linkedin.com/in/ivantay/)
 
