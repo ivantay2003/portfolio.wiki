@@ -149,6 +149,15 @@ https://youtu.be/9r5je7hPrXs
 <br>
 Sharing the same script for iOS and Android  (video coming up soon)
 
+<br>
+
+Showcase : Straits Times mobile app automation 
+
+
+https://github.com/ivantay2003/StraitsTimesAndroid
+
+https://youtu.be/_e4vrt6XuAk
+
 <br><br><br>
 # Development projects completed by Ivan (iOS / NodeJS)
 
