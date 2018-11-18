@@ -149,9 +149,11 @@ https://youtu.be/9r5je7hPrXs
 <br>
 Sharing the same script for iOS and Android  (video coming up soon)
 
-<br>
+<br><br><br>
 
-Showcase : Straits Times mobile app automation 
+# Showcase Project
+<br>
+Straits Times mobile app automation 
 
 
 https://github.com/ivantay2003/StraitsTimesAndroid
