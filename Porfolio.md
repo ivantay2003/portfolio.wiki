@@ -152,7 +152,7 @@ __Sharing the same script for iOS and Android. (video coming up soon)__
 
 <br><br><br>
 
-# Showcase Demo Projects
+# Showcase Demos
 <br>
 
 __Android : Straits Times mobile app automation__ 
