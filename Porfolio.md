@@ -3,7 +3,7 @@
 # Automation video contents developed by Ivan
 
 
-Web Automation - Robot Framework in Selenium
+__Web Automation - Robot Framework in Selenium__
 
 https://youtu.be/LulvLdfRN2w
 
@@ -11,27 +11,27 @@ https://youtu.be/LulvLdfRN2w
 
 <br>
 
-Mobile Automation - Running Appium in Robot Framework
+__Mobile Automation - Running Appium in Robot Framework__
 
 https://youtu.be/vhB7ygreVIY
 
 
 <br>
 
-Selenium Automation : Page convert to POM
+__Selenium Automation : Page convert to POM__
 
 https://youtu.be/6jrwvvMJVsM
 
 <br>
 
-Selenium Automation : Converting to BDD
+__Selenium Automation : Converting to BDD__
 
 https://youtu.be/Y-05jpO_fS8
 
 <br>
 
 
-Mobile automation android (1/10) - Introduction
+__Mobile automation android (1/10) - Introduction__
 
 https://youtu.be/NPgrnLyRMAw
 
@@ -39,88 +39,88 @@ https://youtu.be/NPgrnLyRMAw
 <br>
 
 
-Mobile automation android (2/10) - Setting up project in Eclipse
+__Mobile automation android (2/10) - Setting up project in Eclipse__
 
 https://youtu.be/NPgrnLyRMAw
 
 <br>
 
 
-Mobile automation android (3/10) - Desired Capabilities
+__Mobile automation android (3/10) - Desired Capabilities__
 
 https://youtu.be/5fycNbBE1TU
 
 <br>
 
 
-Mobile automation android (4/10) - Finding Elements (Appium)
+__Mobile automation android (4/10) - Finding Elements (Appium)__
 
 https://youtu.be/QQUPVFUJnKc
 
 <br>
 
-Mobile automation android (5/10) - Getting into POM
+__Mobile automation android (5/10) - Getting into POM__
 
 https://youtu.be/rYc3AlRzcNM
 
 <br>
 
-Mobile automation android (6/10) - Converting the script to BDD
+__Mobile automation android (6/10) - Converting the script to BDD__
 
 https://youtu.be/G7AZob3nkW0
 
 
 <br>
 
-Mobile automation iOS (7/10) - Setting up iOS
+__Mobile automation iOS (7/10) - Setting up iOS__
 
 https://youtu.be/3pcQVMtT6k8
 
 <br>
 
-Mobile automation iOS (8/10) - Desired Capabilities
+__Mobile automation iOS (8/10) - Desired Capabilities__
 
 https://youtu.be/zggIYnGLUKw
 
 <br>
 
-Mobile automation iOS (9/10) - Finding Elements in iOS
+__Mobile automation iOS (9/10) - Finding Elements in iOS__
 
 https://youtu.be/9XRvPiRrNGc
 
 <br>
 
-Mobile automation (10/10) - Hybrid automation for iOS and Android
+__Mobile automation (10/10) - Hybrid automation for iOS and Android__
 
 https://youtu.be/fhSfEMDtfxY
 
 <br>
 
-Android automation : Shopback demo - purchasing an item and verifying the price
+__Android automation : Shopback demo - purchasing an item and verifying the price__
 
 https://youtu.be/wmIkXPgLcKo
 
 <br>
 
-API backend testing with mobile (iOS / Android)
+__API backend testing with mobile (iOS / Android)__
 
 https://youtu.be/dDhlrmuI_H0
 
 <br>
 
-Ground up of Software QA testing - Web Application Test documents to testing and automation (1/2)
+__Ground up of Software QA testing - Web Application Test documents to testing and automation (1/2)__
 
 https://youtu.be/AmiNlwON0e8
 
 <br>
 
-Ground up of Software QA testing - Web Application Design Patterns of test script (2/2)
+__Ground up of Software QA testing - Web Application Design Patterns of test script (2/2)__
 
 https://youtu.be/Yv1ZAdFZ-fQ
 
 <br>
 
-Test scenarios to automating in BDD Cucumber Java
+__Test scenarios to automating in BDD Cucumber Java__
 
 https://youtu.be/R7IEIv8fxHk
 
@@ -129,32 +129,32 @@ https://github.com/ivantay2003/BDD_Cucumber
 
 <br>
 
-RESTful API Basic introduction and testing with Postman 1/3  
+__RESTful API Basic introduction and testing with Postman 1/3__  
 
 https://youtu.be/LXLp1OwN3RQ
 
 <br>
 
-RESTful API Basic testing with mocha and chai 2/3  
+__RESTful API Basic testing with mocha and chai 2/3__  
 
 https://youtu.be/kw3pidDfu8M
 
 
 <br>
 
-RESTful API Basic testing with mocha and chai 3/3  
+__RESTful API Basic testing with mocha and chai 3/3__  
 
 https://youtu.be/9r5je7hPrXs
 
 <br>
-Sharing the same script for iOS and Android  (video coming up soon)
+__Sharing the same script for iOS and Android  (video coming up soon) __
 
 <br><br><br>
 
 # Showcase Project
 <br>
 
-Android : Straits Times mobile app automation 
+__Android : Straits Times mobile app automation__ 
 
 
 https://youtu.be/_e4vrt6XuAk
@@ -163,7 +163,7 @@ https://github.com/ivantay2003/StraitsTimesAndroid
 
 <br>
 
-Web: Reddit add comments and up/down vote in subreddits. Generate report in Extent Report
+__Web: Reddit add comments and up/down vote in subreddits. Generate report in Extent Report__
 
 https://youtu.be/xZhHoQo3r8U
 
@@ -171,7 +171,7 @@ https://github.com/ivantay2003/wed_reddit
 
 <br>
 
-Android : Homage app user registration 
+__Android : Homage app user registration__ 
 
 https://github.com/ivantay2003/android_homage_registration
 
@@ -182,48 +182,48 @@ https://github.com/ivantay2003/android_homage_registration
 
 
 <br><br>
-Basic Food Recognition on iOS (using CoreML)
+__Basic Food Recognition on iOS (using CoreML)__
 
 https://youtu.be/YZNfuj0NmE8
 
 <br>
 
-Flower image Recognize iOS app (using CoreML)
+__Flower image Recognize iOS app (using CoreML)__
 
 https://youtu.be/AtiX63PanCc
 
 <br>
 
-Inspiration Quotes iOS (pending Apple Store approval)
+__Inspiration Quotes iOS (pending Apple Store approval)__
 
 <br>
 
-Bitcoin Currency Tracker iOS (pending Apple Store approval)
+__Bitcoin Currency Tracker iOS (pending Apple Store approval)__
 
 <br>
 
-Weather / Location Services (using NodeJS)
+__Weather / Location Services (using NodeJS)__
  
 https://youtu.be/1A2zTgUN2po
 
 <br>
 
-Available parking lots in HDB apartments  (using NodeJS)
+__Available parking lots in HDB apartments  (using NodeJS)__
  
 https://youtu.be/SEcSss0oPCk
 
 <br>
 
-REST API for Weather Forecast (using NodeJS)
+__REST API for Weather Forecast (using NodeJS)__
 
 http://rest-weather-api.herokuapp.com
 
 <br>
 
-MRT REST API delay services (using NodeJS)
+__MRT REST API delay services (using NodeJS)__
 
 Contact Ivan for demo
 
 <br><br><br><br>
-I can be contacted by [Linkedin](https://www.linkedin.com/in/ivantay/) or Skype : tay.phones
+I can be contacted by *[Linkedin](https://www.linkedin.com/in/ivantay/)* or Skype : *tay.phones*
 
