@@ -147,11 +147,12 @@ __RESTful API Basic testing with mocha and chai 3/3__
 https://youtu.be/9r5je7hPrXs
 
 <br>
-Sharing the same script for iOS and Android. (video coming up soon)
+
+__Sharing the same script for iOS and Android. (video coming up soon)__
 
 <br><br><br>
 
-# Showcase Project
+# Showcase Demo Projects
 <br>
 
 __Android : Straits Times mobile app automation__ 
@@ -220,9 +221,9 @@ http://rest-weather-api.herokuapp.com
 
 <br>
 
-__MRT REST API delay services (using NodeJS)__
+__MRT Trains REST API delay services (using NodeJS)__
 
-Contact Ivan for demo
+Contact [Ivan](https://www.linkedin.com/in/ivantay) for demo
 
 <br><br><br><br>
 I can be contacted by *[Linkedin](https://www.linkedin.com/in/ivantay/)* or Skype : *tay.phones*
