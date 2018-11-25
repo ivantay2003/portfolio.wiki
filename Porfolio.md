@@ -159,13 +159,13 @@ Android : Straits Times mobile app automation
 
 https://github.com/ivantay2003/StraitsTimesAndroid
 
-https://youtu.be/_e4vrt6XuAk
+https://github.com/ivantay2003/StraitsTimesAndroid
 
 <br>
 
-Web: Reddit add comments and up/down vote in subreddits
+Web: Reddit add comments and up/down vote in subreddits. Generate report in Extent Report
 
-https://youtu.be/xZhHoQo3r8U  
+https://github.com/ivantay2003/wed_reddit 
 
 <br>
 
