@@ -147,7 +147,7 @@ __RESTful API Basic testing with mocha and chai 3/3__
 https://youtu.be/9r5je7hPrXs
 
 <br>
-__Sharing the same script for iOS and Android  (video coming up soon) __
+Sharing the same script for iOS and Android. (video coming up soon)
 
 <br><br><br>
 
