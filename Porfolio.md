@@ -24,11 +24,11 @@ https://github.com/ivantay2003/SeleniumPom
 
 https://youtu.be/6jrwvvMJVsM
 
-https://youtu.be/Y-05jpO_fS8
-
 <br>
 
 __Selenium Automation : Converting to BDD__
+
+https://github.com/ivantay2003/SeleniumPom
 
 https://youtu.be/Y-05jpO_fS8
 
