@@ -20,7 +20,11 @@ https://youtu.be/vhB7ygreVIY
 
 __Selenium Automation : Page convert to POM__
 
+https://github.com/ivantay2003/SeleniumPom
+
 https://youtu.be/6jrwvvMJVsM
+
+https://youtu.be/Y-05jpO_fS8
 
 <br>
 
