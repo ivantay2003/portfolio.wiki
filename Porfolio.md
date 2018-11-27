@@ -238,7 +238,7 @@ http://rest-weather-api.herokuapp.com
 
 __MRT Trains REST API delay services (using NodeJS)__
 
-Contact [Ivan](https://www.linkedin.com/in/ivantay) for demo
+Contact [Ivan](https://www.linkedin.com/in/ivantay) for demo on MRT Trains REST API
 
 <br><br><br><br>
 I can be contacted by *[Linkedin](https://www.linkedin.com/in/ivantay/)* or Skype : *tay.phones*
