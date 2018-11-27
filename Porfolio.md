@@ -135,11 +135,15 @@ https://github.com/ivantay2003/BDD_Cucumber
 
 __RESTful API Basic introduction and testing with Postman 1/3__  
 
+https://github.com/ivantay2003/MochaChai_Tutorial
+
 https://youtu.be/LXLp1OwN3RQ
 
 <br>
 
 __RESTful API Basic testing with mocha and chai 2/3__  
+
+https://github.com/ivantay2003/MochaChai_Tutorial
 
 https://youtu.be/kw3pidDfu8M
 
@@ -147,6 +151,8 @@ https://youtu.be/kw3pidDfu8M
 <br>
 
 __RESTful API Basic testing with mocha and chai 3/3__  
+
+https://github.com/ivantay2003/MochaChai_Tutorial
 
 https://youtu.be/9r5je7hPrXs
 
@@ -166,17 +172,21 @@ https://youtu.be/_e4vrt6XuAk
 
 https://github.com/ivantay2003/StraitsTimesAndroid
 
+https://youtu.be/_e4vrt6XuAk
+
 <br>
 
 __Web: Reddit add comments and up/down vote in subreddits. Generate report in Extent Report__
 
-https://youtu.be/xZhHoQo3r8U
-
 https://github.com/ivantay2003/wed_reddit 
+
+https://youtu.be/xZhHoQo3r8U
 
 <br>
 
 __Android : Homage app user registration__ 
+
+https://youtu.be/62SV5KK9gns
 
 https://github.com/ivantay2003/android_homage_registration
 
