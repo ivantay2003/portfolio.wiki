@@ -171,9 +171,6 @@ __Sharing the same script for iOS and Android. (video coming up soon)__
 
 __Android : Straits Times mobile app automation__ 
 
-
-https://youtu.be/_e4vrt6XuAk
-
 https://github.com/ivantay2003/StraitsTimesAndroid
 
 https://youtu.be/_e4vrt6XuAk
