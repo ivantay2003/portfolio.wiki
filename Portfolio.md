@@ -1,0 +1,245 @@
+# Portfolio
+<br><br>
+# Automation video contents developed by Ivan
+
+
+__Web Automation - Robot Framework in Selenium__
+
+https://youtu.be/LulvLdfRN2w
+
+
+
+<br>
+
+__Mobile Automation - Running Appium in Robot Framework__
+
+https://youtu.be/vhB7ygreVIY
+
+
+<br>
+
+__Selenium Automation : Page convert to POM__
+
+https://github.com/ivantay2003/SeleniumPom
+
+https://youtu.be/6jrwvvMJVsM
+
+<br>
+
+__Selenium Automation : Converting to BDD__
+
+https://github.com/ivantay2003/SeleniumPom
+
+https://youtu.be/Y-05jpO_fS8
+
+<br>
+
+
+__Mobile automation android (1/10) - Introduction__
+
+https://youtu.be/NPgrnLyRMAw
+
+
+<br>
+
+
+__Mobile automation android (2/10) - Setting up project in Eclipse__
+
+https://youtu.be/NPgrnLyRMAw
+
+<br>
+
+
+__Mobile automation android (3/10) - Desired Capabilities__
+
+https://youtu.be/5fycNbBE1TU
+
+<br>
+
+
+__Mobile automation android (4/10) - Finding Elements (Appium)__
+
+https://youtu.be/QQUPVFUJnKc
+
+<br>
+
+__Mobile automation android (5/10) - Getting into POM__
+
+https://youtu.be/rYc3AlRzcNM
+
+<br>
+
+__Mobile automation android (6/10) - Converting the script to BDD__
+
+https://youtu.be/G7AZob3nkW0
+
+
+<br>
+
+__Mobile automation iOS (7/10) - Setting up iOS__
+
+https://youtu.be/3pcQVMtT6k8
+
+<br>
+
+__Mobile automation iOS (8/10) - Desired Capabilities__
+
+https://youtu.be/zggIYnGLUKw
+
+<br>
+
+__Mobile automation iOS (9/10) - Finding Elements in iOS__
+
+https://youtu.be/9XRvPiRrNGc
+
+<br>
+
+__Mobile automation (10/10) - Hybrid automation for iOS and Android__
+
+https://youtu.be/fhSfEMDtfxY
+
+<br>
+
+__Android automation : Shopback demo - purchasing an item and verifying the price__
+
+https://youtu.be/wmIkXPgLcKo
+
+<br>
+
+__API backend testing with mobile (iOS / Android)__
+
+https://youtu.be/dDhlrmuI_H0
+
+<br>
+
+__Ground up of Software QA testing - Web Application Test documents to testing and automation (1/2)__
+
+https://github.com/ivantay2003/automation_web_java_groundup
+
+https://youtu.be/AmiNlwON0e8
+
+<br>
+
+__Ground up of Software QA testing - Web Application Design Patterns of test script (2/2)__
+
+https://github.com/ivantay2003/automation_web_java_groundup_v2
+
+https://youtu.be/Yv1ZAdFZ-fQ
+
+<br>
+
+__Test scenarios to automating in BDD Cucumber Java__
+
+https://youtu.be/R7IEIv8fxHk
+
+https://github.com/ivantay2003/BDD_Cucumber
+
+
+<br>
+
+__RESTful API Basic introduction and testing with Postman 1/3__  
+
+https://github.com/ivantay2003/MochaChai_Tutorial
+
+https://youtu.be/LXLp1OwN3RQ
+
+<br>
+
+__RESTful API Basic testing with mocha and chai 2/3__  
+
+https://github.com/ivantay2003/MochaChai_Tutorial
+
+https://youtu.be/kw3pidDfu8M
+
+
+<br>
+
+__RESTful API Basic testing with mocha and chai 3/3__  
+
+https://github.com/ivantay2003/MochaChai_Tutorial
+
+https://youtu.be/9r5je7hPrXs
+
+<br>
+
+__Sharing the same script for iOS and Android. (video coming up soon)__
+
+<br><br><br>
+
+# Showcase Demos
+<br>
+
+__Android : Straits Times mobile app automation__ 
+
+https://github.com/ivantay2003/StraitsTimesAndroid
+
+https://youtu.be/_e4vrt6XuAk
+
+<br>
+
+__Web: Reddit add comments and up/down vote in subreddits. Generate report in Extent Report__
+
+https://github.com/ivantay2003/wed_reddit 
+
+https://youtu.be/xZhHoQo3r8U
+
+<br>
+
+__Android : Homage app user registration__ 
+
+https://youtu.be/62SV5KK9gns
+
+https://github.com/ivantay2003/android_homage_registration
+
+<br><br><br>
+# Development projects completed by Ivan (iOS / NodeJS)
+
+
+
+
+<br><br>
+__Basic Food Recognition on iOS (using CoreML)__
+
+https://youtu.be/YZNfuj0NmE8
+
+<br>
+
+__Flower image Recognize iOS app (using CoreML)__
+
+https://youtu.be/AtiX63PanCc
+
+<br>
+
+__Inspiration Quotes iOS (pending Apple Store approval)__
+
+<br>
+
+__Bitcoin Currency Tracker iOS (pending Apple Store approval)__
+
+<br>
+
+__Weather / Location Services (using NodeJS)__
+ 
+https://youtu.be/1A2zTgUN2po
+
+<br>
+
+__Available parking lots in HDB apartments  (using NodeJS)__
+ 
+https://youtu.be/SEcSss0oPCk
+
+<br>
+
+__REST API for Weather Forecast (using NodeJS)__
+
+http://rest-weather-api.herokuapp.com
+
+<br>
+
+__MRT Trains REST API delay services (using NodeJS)__
+
+Contact [Ivan](https://www.linkedin.com/in/ivantay) for demo on MRT Trains REST API
+
+<br><br><br><br>
+I can be contacted by *[Linkedin](https://www.linkedin.com/in/ivantay/)* or Skype : *tay.phones*
+
