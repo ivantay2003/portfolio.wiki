@@ -114,11 +114,15 @@ https://youtu.be/dDhlrmuI_H0
 
 __Ground up of Software QA testing - Web Application Test documents to testing and automation (1/2)__
 
+https://github.com/ivantay2003/automation_web_java_groundup
+
 https://youtu.be/AmiNlwON0e8
 
 <br>
 
 __Ground up of Software QA testing - Web Application Design Patterns of test script (2/2)__
+
+https://github.com/ivantay2003/automation_web_java_groundup_v2
 
 https://youtu.be/Yv1ZAdFZ-fQ
 
