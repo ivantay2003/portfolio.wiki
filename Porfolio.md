@@ -197,7 +197,7 @@ https://github.com/ivantay2003/android_homage_registration
 
 
 <br><br>
-__Homage Mobile__
+__Homage Mobile (Android / iOS)__
 
 https://www.youtube.com/playlist?list=PL2wIDMPNFtbiibEX4oOn7reswvTFsaYt4
 
