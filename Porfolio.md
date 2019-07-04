@@ -191,6 +191,23 @@ https://youtu.be/62SV5KK9gns
 
 https://github.com/ivantay2003/android_homage_registration
 
+
+<br><br><br>
+# Some of the disclosed assignments
+
+
+<br><br>
+__Homage Mobile__
+
+https://www.youtube.com/playlist?list=PL2wIDMPNFtbiibEX4oOn7reswvTFsaYt4
+
+
+<br>
+
+__Agoda web smoke on payment__
+
+https://youtu.be/okEuxeDjpyI
+
 <br><br><br>
 # Development projects completed by Ivan (iOS / NodeJS)
 
