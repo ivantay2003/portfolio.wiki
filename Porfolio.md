@@ -206,6 +206,7 @@ https://www.youtube.com/playlist?list=PL2wIDMPNFtbiibEX4oOn7reswvTFsaYt4
 
 __Agoda web smoke on payment__
 
+Tested framework on ecommerce <br>
 https://youtu.be/okEuxeDjpyI
 
 <br>
