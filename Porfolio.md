@@ -199,7 +199,7 @@ https://github.com/ivantay2003/android_homage_registration
 <br><br>
 __Homage Mobile (Android / iOS)__
 
-https://www.youtube.com/playlist?list=PL2wIDMPNFtbiibEX4oOn7reswvTFsaYt4
+https://www.youtube.com/playlist?list=PL2wIDMPNFtbiibEX4oOn7reswvTFsaYt4 (Playlist)
 
 
 <br>
@@ -207,16 +207,16 @@ https://www.youtube.com/playlist?list=PL2wIDMPNFtbiibEX4oOn7reswvTFsaYt4
 __Agoda web smoke on payment__
 
 Tested framework on ecommerce <br>
-https://youtu.be/okEuxeDjpyI
+https://youtu.be/okEuxeDjpyI (Order payment)
 
 <br>
 
 __Lalamove mobile automation on ordering__
 
 Created 20 test cases for the mobile app<br>
-https://youtu.be/9jO_vQ_dvA4
+https://youtu.be/9jO_vQ_dvA4 (Making an order)
 
-https://youtu.be/8qpE_0BORUI
+https://youtu.be/8qpE_0BORUI (Registration)
 
 <br><br><br>
 # Development projects completed by Ivan (iOS / NodeJS)
