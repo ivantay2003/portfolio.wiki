@@ -242,7 +242,9 @@ __Inspiration Quotes iOS (pending Apple Store approval)__
 <br>
 
 __Bitcoin Currency Tracker iOS__
+
 https://apps.apple.com/sg/app/bitcoin-tracker-lite/id531553961
+
 <br>
 
 __Weather / Location Services (using NodeJS)__
