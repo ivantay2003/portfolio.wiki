@@ -208,6 +208,15 @@ __Agoda web smoke on payment__
 
 https://youtu.be/okEuxeDjpyI
 
+<br>
+
+__Lalamove mobile automation on ordering__
+
+Created 20 test cases for the mobile app<br>
+https://youtu.be/9jO_vQ_dvA4
+
+https://youtu.be/8qpE_0BORUI
+
 <br><br><br>
 # Development projects completed by Ivan (iOS / NodeJS)
 
