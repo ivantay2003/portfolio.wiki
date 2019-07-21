@@ -218,6 +218,15 @@ https://youtu.be/9jO_vQ_dvA4 (Making an order)
 
 https://youtu.be/8qpE_0BORUI (Registration)
 
+
+<br>
+
+__Telegram Android on data exchange__
+
+Develop a data exchange to send and receive message between 2 mobile app<br>
+https://youtu.be/31z_vQ_th01 (Explain how data exchange able to send and receive chat messages in 2 android mobile)
+
+
 <br><br><br>
 # Development projects completed by Ivan (iOS / NodeJS)
 
