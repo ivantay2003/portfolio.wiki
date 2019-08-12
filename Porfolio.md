@@ -278,8 +278,8 @@ __MRT Trains REST API delay services (using NodeJS)__
 
 https://github.com/ivantay2003/MRTStatus
 <br>
-Contact [Ivan](https://www.linkedin.com/in/ivantay) for demo on MRT Trains REST API
+Contact [Ivan](linkedin.ivantay.org) for demo on MRT Trains REST API
 
 <br><br><br><br>
-I can be contacted by *[Linkedin](https://www.linkedin.com/in/ivantay/)* or Skype : *tay.phones*
+I can be contacted by *[Linkedin](linkedin.ivantay.org)* or Skype : *tay.phones*
 
