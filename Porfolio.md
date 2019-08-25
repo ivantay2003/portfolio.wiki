@@ -281,5 +281,5 @@ https://github.com/ivantay2003/MRTStatus
 Contact [Ivan](linkedin.ivantay.org) for demo on MRT Trains REST API
 
 <br><br><br><br>
-I can be contacted by *[Linkedin](linkedin.ivantay.org)* or Skype : *tay.phones*
+I can be contacted by [Linkedin](linkedin.ivantay.org) or Skype : *tay.phones*
 
