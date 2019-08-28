@@ -125,7 +125,7 @@ __Android : Homage app user registration -__ [Video](https://youtu.be/62SV5KK9gn
 
 
 <br><br>
-__Homage Mobile (Android / iOS) __ 
+__Homage Mobile (Android / iOS)__ 
 [Video Playlist](https://www.youtube.com/playlist?list=PL2wIDMPNFtbiibEX4oOn7reswvTFsaYt4)
 
 
