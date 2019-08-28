@@ -142,6 +142,11 @@ __Android : Homage app user registration -__ [Video](https://youtu.be/62SV5KK9gn
 __Web: Shopping in a car eCommerce -__ [Video](https://youtu.be/sc5SuR5DuaE) 
 
 
+<br>
+
+__Web: Shopping in a Amazon eCommerce -__ [Video](https://youtu.be/onhVThMHSqY) 
+
+
 <br><br><br>
 # Some of the disclosed assignments
 
