@@ -14,11 +14,7 @@ __Mobile Automation - Running Appium in Robot Framework -__ [Video](https://yout
 
 <br>
 
-__Selenium Automation : Page convert to POM__
-
-https://github.com/ivantay2003/SeleniumPom
-
-https://youtu.be/6jrwvvMJVsM
+__Selenium Automation : Page convert to POM -__ [Git](https://github.com/ivantay2003/SeleniumPom) | [Video](https://youtu.be/6jrwvvMJVsM)
 
 <br>
 
