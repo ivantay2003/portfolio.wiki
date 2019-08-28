@@ -225,11 +225,11 @@ __Available parking lots in HDB apartments  (using NodeJS) -__ [Video](https://y
 
 <br>
 
-__REST API for Weather Forecast (using NodeJS) -__ [Link](http://rest-weather-api.herokuapp.com)
+__RESTful API for Weather Forecast (using NodeJS) -__ [Link](http://rest-weather-api.herokuapp.com)
 
 <br>
 
-__MRT Trains REST API delay services (using NodeJS) -__ [Git](https://github.com/ivantay2003/MRTStatus)
+__MRT Trains RESTful API delay services (using NodeJS) -__ [Git](https://github.com/ivantay2003/MRTStatus)
 <br>
 Contact [Ivan](http://www.linkedln.ivantay.org) for demo on MRT Trains REST API
 
