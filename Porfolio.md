@@ -195,7 +195,7 @@ Develop a testing framework validating general mobile application with RestAPI. 
 
 
 <br><br><br>
-# Development projects completed by Ivan (iOS / NodeJS)
+# Development projects completed by Ivan (iOS / NodeJS / Machine Learning)
 
 
 
