@@ -154,7 +154,7 @@ __Web: Customer E2E purchase in a Amazon eCommerce -__ [Video](https://youtu.be/
 <br><br>
 __Homage Mobile (Android / iOS)__ 
 
-Created several test scripts on Android, iOS and web application on Appium / Selenium (POM) <br>
+Created several test scripts on Android, iOS and web application on Appium / Selenium (Data Driven) <br>
 [Video Playlist](https://www.youtube.com/playlist?list=PL2wIDMPNFtbiibEX4oOn7reswvTFsaYt4)
 
 
@@ -162,7 +162,7 @@ Created several test scripts on Android, iOS and web application on Appium / Sel
 
 __Agoda web smoke on payment__
 
-Tested Selenium framework on ecommerce <br>
+Develop Selenium framework (Hybrid) on ecommerce. Automate 132 test cases <br>
 [Video on Order Payment](https://youtu.be/okEuxeDjpyI) 
 
 <br>
@@ -178,7 +178,7 @@ Created 350 test cases for the mobile app<br>
 
 __Telegram Android on data exchange__
 
-Develop a data exchange to send and receive message between 2 mobile app<br>
+Develop a data exchange to send and receive message between 2 mobile app on parallel<br>
 [Data exchange between 2 android device](https://youtu.be/31z_vQ_th01)
 
 
