@@ -84,7 +84,7 @@ __Ground up of Software QA testing - Web Application Design Patterns of test scr
 
 <br>
 
-__Test scenarios to automating in BDD Cucumber Java -__ [Video](https://youtu.be/R7IEIv8fxHk) | [Git](https://github.com/ivantay2003/BDD_Cucumber)
+__Test scenarios to automating in BDD Cucumber Java -__ [Git](https://github.com/ivantay2003/BDD_Cucumber) | [Video](https://youtu.be/R7IEIv8fxHk) 
 
 
 <br>
