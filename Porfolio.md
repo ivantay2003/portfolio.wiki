@@ -125,7 +125,7 @@ __Android : Homage app user registration -__ [Video](https://youtu.be/62SV5KK9gn
 
 
 <br><br>
-__Homage Mobile (Android / iOS) -__ 
+__Homage Mobile (Android / iOS) __ 
 [Video Playlist](https://www.youtube.com/playlist?list=PL2wIDMPNFtbiibEX4oOn7reswvTFsaYt4)
 
 
@@ -142,7 +142,6 @@ __Lalamove mobile automation on ordering__
 
 Created 20 test cases for the mobile app<br> 
 [Video on making an order](https://youtu.be/9jO_vQ_dvA4) 
-
 [Video on Registration](https://youtu.be/8qpE_0BORUI)
 
 
