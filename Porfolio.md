@@ -102,20 +102,20 @@ __RESTful API Basic testing with mocha and chai 3/3 -__ [Git](https://github.com
 
 <br>
 
-__Mobile verification with Rest API using Appium and Rest Assured - Setting up (1/4) -__ [Git](https://github.com/ivantay2003/weathersgmobile) | [Video](https://youtu.be/aFlLEXHY8Zs)
+__Mobile verification with RESTful API using Appium and Rest Assured - Setting up (1/4) -__ [Git](https://github.com/ivantay2003/weathersgmobile) | [Video](https://youtu.be/aFlLEXHY8Zs)
 
 <br>
 
-__Mobile verification with Rest API using Appium and Rest Assured - Rest API with Rest Assured (2/4) -__ [Git](https://github.com/ivantay2003/weathersgmobile) | [Video](https://youtu.be/TqtkRykaUwk)
+__Mobile verification with RESTful API using Appium and Rest Assured - Rest API with Rest Assured (2/4) -__ [Git](https://github.com/ivantay2003/weathersgmobile) | [Video](https://youtu.be/TqtkRykaUwk)
 
 <br>
 
-__Mobile verification with Rest API using Appium and Rest Assured - Appium Mobile scripting (3/4) -__ [Git](https://github.com/ivantay2003/weathersgmobile) | [Video](https://youtu.be/rZ1BmukDZNE)
+__Mobile verification with RESTful API using Appium and Rest Assured - Appium Mobile scripting (3/4) -__ [Git](https://github.com/ivantay2003/weathersgmobile) | [Video](https://youtu.be/rZ1BmukDZNE)
 
 
 <br>
 
-__Mobile verification with Rest API using Appium and Rest Assured - Summary POM (4/4) -__ [Git](https://github.com/ivantay2003/weathersgmobile) | [Video](https://youtu.be/gND11L5Nfuk)
+__Mobile verification with RESTful API using Appium and Rest Assured - Summary POM (4/4) -__ [Git](https://github.com/ivantay2003/weathersgmobile) | [Video](https://youtu.be/gND11L5Nfuk)
 
 
 <br>
@@ -184,9 +184,9 @@ Develop a data exchange to send and receive message between 2 mobile app<br>
 
 <br>
 
-__Weather mobile app with backend API__
+__Weather@SG app with backend RESTful API (Android/iOS)__
 
-Develop a testing framework validating general mobile application with RestAPI. Created 15 test cases verifying backend and mobile as a sample<br>
+Develop a testing framework validating general mobile application with RESTful API. Created 25 test cases verifying backend and mobile as a sample<br>
 [Git](https://github.com/ivantay2003/weathersgmobile) | [Video](https://youtu.be/7-MVDccL9vw) 
 
 
