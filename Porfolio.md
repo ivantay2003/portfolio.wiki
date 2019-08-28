@@ -9,7 +9,7 @@ __Web Automation - Robot Framework in Selenium -__ [Video](https://youtu.be/Lulv
 
 <br>
 
-__Mobile Automation - Running Appium in Robot Framework - __ [Video](https://youtu.be/vhB7ygreVIY)
+__Mobile Automation - Running Appium in Robot Framework -__ [Video](https://youtu.be/vhB7ygreVIY)
 
 
 <br>
