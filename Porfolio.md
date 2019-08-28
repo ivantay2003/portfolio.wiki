@@ -127,7 +127,7 @@ __Android : Homage app user registration -__ [Video](https://youtu.be/62SV5KK9gn
 <br><br>
 __Homage Mobile (Android / iOS)__ 
 
-Created several test cases on Android, iOS and web application
+Created several test cases on Android, iOS and web application <br>
 [Video Playlist](https://www.youtube.com/playlist?list=PL2wIDMPNFtbiibEX4oOn7reswvTFsaYt4)
 
 
@@ -153,6 +153,19 @@ __Telegram Android on data exchange__
 
 Develop a data exchange to send and receive message between 2 mobile app<br>
 [Data exchange between 2 android device](https://youtu.be/31z_vQ_th01)
+
+
+<br>
+
+__Weather mobile app with backend API__
+
+Develop a testing framework validating general mobile application with RestAPI. Created 15 test cases as a sample
+[Video on 24 hour forecast with Android and backend API](https://youtu.be/7-MVDccL9vw)
+[Git](https://github.com/ivantay2003/weathersgmobile)
+
+
+
+
 
 
 <br><br><br>
