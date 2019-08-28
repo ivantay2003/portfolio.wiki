@@ -192,7 +192,7 @@ __REST API for Weather Forecast (using NodeJS) -__ [Link](http://rest-weather-ap
 
 __MRT Trains REST API delay services (using NodeJS) -__ [Git](https://github.com/ivantay2003/MRTStatus)
 <br>
-Contact [Ivan](linkedin.ivantay.org) for demo on MRT Trains REST API
+Contact [Ivan](http://www.linkedln.ivantay.org) for demo on MRT Trains REST API
 
 <br><br><br><br>
 I can be contacted by [Linkedin](http://www.linkedln.ivantay.org) or Skype : *tay.phones*
