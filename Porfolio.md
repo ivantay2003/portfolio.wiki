@@ -93,7 +93,7 @@ __RESTful API Basic introduction and testing with Postman 1/3 -__ [Git](https://
 
 <br>
 
-__RESTful API Basic testing with mocha and chai 2/3 -__ [Git](https://github.com/ivantay2003/MochaChai_Tutorial | [Video](https://youtu.be/kw3pidDfu8M)
+__RESTful API Basic testing with mocha and chai 2/3 -__ [Git](https://github.com/ivantay2003/MochaChai_Tutorial) | [Video](https://youtu.be/kw3pidDfu8M)
 
 
 <br>
@@ -125,20 +125,25 @@ __Android : Homage app user registration -__ [Video](https://youtu.be/62SV5KK9gn
 
 
 <br><br>
-__Homage Mobile (Android / iOS) -__ [Video Playlist](https://www.youtube.com/playlist?list=PL2wIDMPNFtbiibEX4oOn7reswvTFsaYt4)
+__Homage Mobile (Android / iOS) -__ 
+
+[Video Playlist](https://www.youtube.com/playlist?list=PL2wIDMPNFtbiibEX4oOn7reswvTFsaYt4)
 
 
 <br>
 
 __Agoda web smoke on payment__
+
 Tested framework on ecommerce <br>
 [Video on Order Payment](https://youtu.be/okEuxeDjpyI) 
 
 <br>
 
 __Lalamove mobile automation on ordering__
-Created 20 test cases for the mobile app<br> - [Video on making an order](https://youtu.be/9jO_vQ_dvA4 
- | [Registration](https://youtu.be/8qpE_0BORUI)
+
+Created 20 test cases for the mobile app<br> 
+[Video on making an order](https://youtu.be/9jO_vQ_dvA4) 
+[Registration](https://youtu.be/8qpE_0BORUI)
 
 
 <br>
@@ -146,7 +151,7 @@ Created 20 test cases for the mobile app<br> - [Video on making an order](https:
 __Telegram Android on data exchange__
 
 Develop a data exchange to send and receive message between 2 mobile app<br>
-https://youtu.be/31z_vQ_th01 (Explain how data exchange able to send and receive chat messages in 2 android mobile)
+[Data exchange between 2 android device](https://youtu.be/31z_vQ_th01)
 
 
 <br><br><br>
@@ -156,15 +161,11 @@ https://youtu.be/31z_vQ_th01 (Explain how data exchange able to send and receive
 
 
 <br><br>
-__Basic Food Recognition on iOS (using CoreML)__
-
-https://youtu.be/YZNfuj0NmE8
+__Basic Food Recognition on iOS (using CoreML) -__ [Video](https://youtu.be/YZNfuj0NmE8)
 
 <br>
 
-__Flower image Recognize iOS app (using CoreML)__
-
-https://youtu.be/AtiX63PanCc
+__Flower image Recognize iOS app (using CoreML)__ [Video](https://youtu.be/AtiX63PanCc)
 
 <br>
 
@@ -172,33 +173,23 @@ __Inspiration Quotes iOS (pending Apple Store approval)__
 
 <br>
 
-__Bitcoin Currency Tracker iOS__
-
-https://apps.apple.com/sg/app/bitcoin-tracker-lite/id531553961
+__Bitcoin Currency Tracker iOS -__ [Apple Store](https://apps.apple.com/sg/app/bitcoin-tracker-lite/id531553961)
 
 <br>
 
-__Weather / Location Services (using NodeJS)__
- 
-https://youtu.be/1A2zTgUN2po
+__Weather / Location Services (using NodeJS) -__ [Video](https://youtu.be/1A2zTgUN2po)
 
 <br>
 
-__Available parking lots in HDB apartments  (using NodeJS)__
- 
-https://youtu.be/SEcSss0oPCk
+__Available parking lots in HDB apartments  (using NodeJS) -__ [Video](https://youtu.be/SEcSss0oPCk)
 
 <br>
 
-__REST API for Weather Forecast (using NodeJS)__
-
-http://rest-weather-api.herokuapp.com
+__REST API for Weather Forecast (using NodeJS) -__ [Link](http://rest-weather-api.herokuapp.com)
 
 <br>
 
-__MRT Trains REST API delay services (using NodeJS)__
-
-https://github.com/ivantay2003/MRTStatus
+__MRT Trains REST API delay services (using NodeJS) -__ [Git](https://github.com/ivantay2003/MRTStatus)
 <br>
 Contact [Ivan](linkedin.ivantay.org) for demo on MRT Trains REST API
 
