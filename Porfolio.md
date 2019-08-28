@@ -148,13 +148,13 @@ __Web: Shopping in a Amazon eCommerce -__ [Video](https://youtu.be/onhVThMHSqY)
 
 
 <br><br><br>
-# Some of the disclosed assignments
+# Some of the disclosed automation assignments
 
 
 <br><br>
 __Homage Mobile (Android / iOS)__ 
 
-Created several test cases on Android, iOS and web application <br>
+Created several test cases on Android, iOS and web application on POM / Appium <br>
 [Video Playlist](https://www.youtube.com/playlist?list=PL2wIDMPNFtbiibEX4oOn7reswvTFsaYt4)
 
 
@@ -162,7 +162,7 @@ Created several test cases on Android, iOS and web application <br>
 
 __Agoda web smoke on payment__
 
-Tested framework on ecommerce <br>
+Tested Selenium framework on ecommerce <br>
 [Video on Order Payment](https://youtu.be/okEuxeDjpyI) 
 
 <br>
