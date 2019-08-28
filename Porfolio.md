@@ -109,7 +109,7 @@ __Sharing the same script for iOS and Android. (video coming up soon)__
 # Showcase Demos
 <br>
 
-__Android : Straits Times mobile app automation -__ [Git](https://github.com/ivantay2003/StraitsTimesAndroid | [Video](https://youtu.be/_e4vrt6XuAk)
+__Android : Straits Times mobile app automation -__ [Git](https://github.com/ivantay2003/StraitsTimesAndroid) | [Video](https://youtu.be/_e4vrt6XuAk)
 
 <br>
 
@@ -131,18 +131,14 @@ __Homage Mobile (Android / iOS) -__ [Video Playlist](https://www.youtube.com/pla
 <br>
 
 __Agoda web smoke on payment__
-
 Tested framework on ecommerce <br>
 [Video on Order Payment](https://youtu.be/okEuxeDjpyI) 
 
 <br>
 
 __Lalamove mobile automation on ordering__
-
-Created 20 test cases for the mobile app<br>
-https://youtu.be/9jO_vQ_dvA4 (Making an order)
-
-https://youtu.be/8qpE_0BORUI (Registration)
+Created 20 test cases for the mobile app<br> - [Video on making an order](https://youtu.be/9jO_vQ_dvA4 
+ | [Registration](https://youtu.be/8qpE_0BORUI)
 
 
 <br>
