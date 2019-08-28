@@ -135,7 +135,7 @@ __Web: Reddit add comments and up/down vote in subreddits. Generate report in Ex
 
 <br>
 
-__Android : Homage app user registration -__ [Video](https://youtu.be/62SV5KK9gns) | [Git](https://github.com/ivantay2003/android_homage_registration)
+__Android : Homage app user registration -__ [Git](https://github.com/ivantay2003/android_homage_registration) | [Video](https://youtu.be/62SV5KK9gns) 
 
 <br>
 
