@@ -23,62 +23,44 @@ __Selenium Automation : Converting to BDD -__ [Git](https://github.com/ivantay20
 <br>
 
 
-__Mobile automation android (1/10) - Introduction__
-
-https://youtu.be/NPgrnLyRMAw
+__Mobile automation android (1/10) - Introduction -__ [Video](https://youtu.be/NPgrnLyRMAw)
 
 
 <br>
 
 
-__Mobile automation android (2/10) - Setting up project in Eclipse__
-
-https://youtu.be/NPgrnLyRMAw
+__Mobile automation android (2/10) - Setting up project in Eclipse -__ [Video](https://youtu.be/Sx-95P-keRA)
 
 <br>
 
 
-__Mobile automation android (3/10) - Desired Capabilities__
-
-https://youtu.be/5fycNbBE1TU
+__Mobile automation android (3/10) - Desired Capabilities -__ [Video](https://youtu.be/5fycNbBE1TU)
 
 <br>
 
 
-__Mobile automation android (4/10) - Finding Elements (Appium)__
-
-https://youtu.be/QQUPVFUJnKc
+__Mobile automation android (4/10) - Finding Elements (Appium) -__ [Video](https://youtu.be/QQUPVFUJnKc)
 
 <br>
 
-__Mobile automation android (5/10) - Getting into POM__
-
-https://youtu.be/rYc3AlRzcNM
+__Mobile automation android (5/10) - Getting into POM -__ [Video](https://youtu.be/rYc3AlRzcNM)
 
 <br>
 
-__Mobile automation android (6/10) - Converting the script to BDD__
-
-https://youtu.be/G7AZob3nkW0
+__Mobile automation android (6/10) - Converting the script to BDD -__ [Video](https://youtu.be/G7AZob3nkW0)
 
 
 <br>
 
-__Mobile automation iOS (7/10) - Setting up iOS__
-
-https://youtu.be/3pcQVMtT6k8
+__Mobile automation iOS (7/10) - Setting up iOS -__ [Video](https://youtu.be/3pcQVMtT6k8)
 
 <br>
 
-__Mobile automation iOS (8/10) - Desired Capabilities__
-
-https://youtu.be/zggIYnGLUKw
+__Mobile automation iOS (8/10) - Desired Capabilities -__ [Video](https://youtu.be/zggIYnGLUKw)
 
 <br>
 
-__Mobile automation iOS (9/10) - Finding Elements in iOS__
-
-https://youtu.be/9XRvPiRrNGc
+__Mobile automation iOS (9/10) - Finding Elements in iOS -__ [Video](https://youtu.be/9XRvPiRrNGc)
 
 <br>
 
