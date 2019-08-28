@@ -18,11 +18,7 @@ __Selenium Automation : Page convert to POM -__ [Git](https://github.com/ivantay
 
 <br>
 
-__Selenium Automation : Converting to BDD__
-
-https://github.com/ivantay2003/SeleniumPom
-
-https://youtu.be/Y-05jpO_fS8
+__Selenium Automation : Converting to BDD -__ [Git](https://github.com/ivantay2003/SeleniumPom) | [Video](https://youtu.be/Y-05jpO_fS8)
 
 <br>
 
