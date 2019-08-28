@@ -102,6 +102,10 @@ __RESTful API Basic testing with mocha and chai 3/3 -__ [Git](https://github.com
 
 <br>
 
+__Mobile verification with Rest API using Appium and Rest Assured - Setting up (1/4) -__ [Git](https://github.com/ivantay2003/weathersgmobile) | [Video](https://youtu.be/aFlLEXHY8Zs)
+
+<br>
+
 __Sharing the same script for iOS and Android. (video coming up soon)__
 
 <br><br><br>
