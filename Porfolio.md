@@ -98,7 +98,7 @@ __RESTful API Basic testing with mocha and chai 2/3 -__ [Git](https://github.com
 
 <br>
 
-__RESTful API Basic testing with mocha and chai 3/3 -__ [Git](https://github.com/ivantay2003/MochaChai_Tutorial | [Video](https://youtu.be/9r5je7hPrXs)
+__RESTful API Basic testing with mocha and chai 3/3 -__ [Git](https://github.com/ivantay2003/MochaChai_Tutorial) | [Video](https://youtu.be/9r5je7hPrXs)
 
 <br>
 
