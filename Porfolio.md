@@ -64,71 +64,41 @@ __Mobile automation iOS (9/10) - Finding Elements in iOS -__ [Video](https://you
 
 <br>
 
-__Mobile automation (10/10) - Hybrid automation for iOS and Android__
-
-https://youtu.be/fhSfEMDtfxY
+__Mobile automation (10/10) - Hybrid automation for iOS and Android -__ [Video](https://youtu.be/fhSfEMDtfxY)
 
 <br>
 
-__Android automation : Shopback demo - purchasing an item and verifying the price__
-
-https://youtu.be/wmIkXPgLcKo
+__Android automation : Shopback demo - purchasing an item and verifying the price -__ [Video](https://youtu.be/wmIkXPgLcKo)
 
 <br>
 
-__API backend testing with mobile (iOS / Android)__
-
-https://youtu.be/dDhlrmuI_H0
+__API backend testing with mobile (iOS / Android) -__ [Video](https://youtu.be/dDhlrmuI_H0)
 
 <br>
 
-__Ground up of Software QA testing - Web Application Test documents to testing and automation (1/2)__
-
-https://github.com/ivantay2003/automation_web_java_groundup
-
-https://youtu.be/AmiNlwON0e8
+__Ground up of Software QA testing - Web Application Test documents to testing and automation (1/2) -__ [Git](https://github.com/ivantay2003/automation_web_java_groundup) | [Video](https://youtu.be/AmiNlwON0e8)
 
 <br>
 
-__Ground up of Software QA testing - Web Application Design Patterns of test script (2/2)__
-
-https://github.com/ivantay2003/automation_web_java_groundup_v2
-
-https://youtu.be/Yv1ZAdFZ-fQ
+__Ground up of Software QA testing - Web Application Design Patterns of test script (2/2) -__ [Git](https://github.com/ivantay2003/automation_web_java_groundup_v2) | [Video](https://youtu.be/Yv1ZAdFZ-fQ)
 
 <br>
 
-__Test scenarios to automating in BDD Cucumber Java__
-
-https://youtu.be/R7IEIv8fxHk
-
-https://github.com/ivantay2003/BDD_Cucumber
+__Test scenarios to automating in BDD Cucumber Java -__ [Video](https://youtu.be/R7IEIv8fxHk) | [Git](https://github.com/ivantay2003/BDD_Cucumber)
 
 
 <br>
 
-__RESTful API Basic introduction and testing with Postman 1/3__  
-
-https://github.com/ivantay2003/MochaChai_Tutorial
-
-https://youtu.be/LXLp1OwN3RQ
+__RESTful API Basic introduction and testing with Postman 1/3 -__ [Git](https://github.com/ivantay2003/MochaChai_Tutorial) | [Video](https://youtu.be/LXLp1OwN3RQ)
 
 <br>
 
-__RESTful API Basic testing with mocha and chai 2/3__  
-
-https://github.com/ivantay2003/MochaChai_Tutorial
-
-https://youtu.be/kw3pidDfu8M
+__RESTful API Basic testing with mocha and chai 2/3 -__ [Git](https://github.com/ivantay2003/MochaChai_Tutorial | [Video](https://youtu.be/kw3pidDfu8M)
 
 
 <br>
 
-__RESTful API Basic testing with mocha and chai 3/3__  
-
-https://github.com/ivantay2003/MochaChai_Tutorial
-
-https://youtu.be/9r5je7hPrXs
+__RESTful API Basic testing with mocha and chai 3/3 -__ [Git](https://github.com/ivantay2003/MochaChai_Tutorial | [Video](https://youtu.be/9r5je7hPrXs)
 
 <br>
 
@@ -139,27 +109,15 @@ __Sharing the same script for iOS and Android. (video coming up soon)__
 # Showcase Demos
 <br>
 
-__Android : Straits Times mobile app automation__ 
-
-https://github.com/ivantay2003/StraitsTimesAndroid
-
-https://youtu.be/_e4vrt6XuAk
+__Android : Straits Times mobile app automation -__ [Git](https://github.com/ivantay2003/StraitsTimesAndroid | [Video](https://youtu.be/_e4vrt6XuAk)
 
 <br>
 
-__Web: Reddit add comments and up/down vote in subreddits. Generate report in Extent Report__
-
-https://github.com/ivantay2003/wed_reddit 
-
-https://youtu.be/xZhHoQo3r8U
+__Web: Reddit add comments and up/down vote in subreddits. Generate report in Extent Report -__ [Git](https://github.com/ivantay2003/wed_reddit) | [Video](https://youtu.be/xZhHoQo3r8U)
 
 <br>
 
-__Android : Homage app user registration__ 
-
-https://youtu.be/62SV5KK9gns
-
-https://github.com/ivantay2003/android_homage_registration
+__Android : Homage app user registration -__ [Video](https://youtu.be/62SV5KK9gns) | [Git](https://github.com/ivantay2003/android_homage_registration)
 
 
 <br><br><br>
@@ -167,9 +125,7 @@ https://github.com/ivantay2003/android_homage_registration
 
 
 <br><br>
-__Homage Mobile (Android / iOS)__
-
-https://www.youtube.com/playlist?list=PL2wIDMPNFtbiibEX4oOn7reswvTFsaYt4 (Playlist)
+__Homage Mobile (Android / iOS) -__ [Video Playlist](https://www.youtube.com/playlist?list=PL2wIDMPNFtbiibEX4oOn7reswvTFsaYt4)
 
 
 <br>
@@ -177,7 +133,7 @@ https://www.youtube.com/playlist?list=PL2wIDMPNFtbiibEX4oOn7reswvTFsaYt4 (Playli
 __Agoda web smoke on payment__
 
 Tested framework on ecommerce <br>
-https://youtu.be/okEuxeDjpyI (Order payment)
+[Video on Order Payment](https://youtu.be/okEuxeDjpyI) 
 
 <br>
 
