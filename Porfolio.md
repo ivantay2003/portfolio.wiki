@@ -124,7 +124,7 @@ __Sharing the same script for iOS and Android. (video coming up soon)__
 
 <br><br><br>
 
-# Showcase Demos
+# Showcase Automation Demos
 <br>
 
 __Android : Straits Times mobile app automation -__ [Git](https://github.com/ivantay2003/StraitsTimesAndroid) | [Video](https://youtu.be/_e4vrt6XuAk)
@@ -144,17 +144,17 @@ __Web: Shopping in a car eCommerce -__ [Video](https://youtu.be/sc5SuR5DuaE)
 
 <br>
 
-__Web: Shopping in a Amazon eCommerce -__ [Video](https://youtu.be/onhVThMHSqY) 
+__Web: Customer E2E purchase in a Amazon eCommerce -__ [Video](https://youtu.be/onhVThMHSqY) 
 
 
 <br><br><br>
-# Some of the disclosed automation assignments
+# Some of The Disclosed Automation Assignments
 
 
 <br><br>
 __Homage Mobile (Android / iOS)__ 
 
-Created several test cases on Android, iOS and web application on POM / Appium <br>
+Created several test scripts on Android, iOS and web application on Appium / Selenium (POM) <br>
 [Video Playlist](https://www.youtube.com/playlist?list=PL2wIDMPNFtbiibEX4oOn7reswvTFsaYt4)
 
 
