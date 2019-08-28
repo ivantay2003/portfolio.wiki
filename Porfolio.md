@@ -106,6 +106,20 @@ __Mobile verification with Rest API using Appium and Rest Assured - Setting up (
 
 <br>
 
+__Mobile verification with Rest API using Appium and Rest Assured - Rest API with Rest Assured (2/4) -__ [Git](https://github.com/ivantay2003/weathersgmobile) | [Video](https://youtu.be/TqtkRykaUwk)
+
+<br>
+
+__Mobile verification with Rest API using Appium and Rest Assured - Appium Mobile scripting (3/4) -__ [Git](https://github.com/ivantay2003/weathersgmobile) | [Video](https://youtu.be/rZ1BmukDZNE)
+
+
+<br>
+
+__Mobile verification with Rest API using Appium and Rest Assured - Summary POM (4/4) -__ [Git](https://github.com/ivantay2003/weathersgmobile) | [Video](https://youtu.be/gND11L5Nfuk)
+
+
+<br>
+
 __Sharing the same script for iOS and Android. (video coming up soon)__
 
 <br><br><br>
