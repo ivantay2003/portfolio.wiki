@@ -120,7 +120,12 @@ __Mobile verification with RESTful API using Appium and Rest Assured - Summary P
 
 <br>
 
-__Mobile automation on Google Map (Android) -__ [Video](https://youtu.be/dfN-tSgNRp4)
+__Mobile automation on Google Map (Android) 1/2 -__ [Video](https://youtu.be/dfN-tSgNRp4)
+
+
+<br>
+
+__Mobile automation on Google Map (iOS) 2/2 -__ [Video](https://youtu.be/8eRoVqh3WMc)
 
 
 <br>
