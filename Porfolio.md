@@ -150,12 +150,17 @@ __Android : Homage app user registration -__ [Git](https://github.com/ivantay200
 
 <br>
 
-__Web: Shopping in a car eCommerce -__ [Video](https://youtu.be/sc5SuR5DuaE) 
+__Web: Shopping in a car eCommerce -__ [Video using Selenium ](https://youtu.be/sc5SuR5DuaE)  | [ Video using Protractor](https://youtu.be/xJCdmW1n-HI) 
 
 
 <br>
 
 __Web: Customer E2E purchase in a Amazon eCommerce -__ [Video](https://youtu.be/onhVThMHSqY) 
+
+
+<br>
+
+__Protractor vs Selenium Java : Which is faster -__ [Video](https://youtu.be/m3YpWSK0c5g)  
 
 
 <br><br><br>
