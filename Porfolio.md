@@ -210,7 +210,7 @@ Develop a testing framework validating general mobile application with RESTful A
 
 __Netflix mobile (iOS / Android)__
 
-Develop a scripts validating general mobile application with RESTful API. Created 20 test cases verifying backend and mobile as a sample<br>
+Develop scripts validating general mobile application with RESTful API. Created 20 test cases verifying backend and mobile as a sample<br>
 [Video](https://youtu.be/1k6cCTdN3Eo) 
 
 
