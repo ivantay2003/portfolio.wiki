@@ -206,6 +206,13 @@ Develop a testing framework validating general mobile application with RESTful A
 [Git](https://github.com/ivantay2003/weathersgmobile) | [Video](https://youtu.be/7-MVDccL9vw) 
 
 
+<br>
+
+__Netflix mobile__
+
+Develop a scripts validating general mobile application with RESTful API. Created 20 test cases verifying backend and mobile as a sample<br>
+[Video](https://youtu.be/1k6cCTdN3Eo) 
+
 
 
 
