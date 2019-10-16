@@ -279,7 +279,7 @@ Contact [Ivan](http://www.linkedln.ivantay.org) for demo on MRT Trains REST API
 
 
 <br><br><br>
-# Technical Articles Written by Ivan
+# Technical Articles Contributions
 
 <br><br>
 Follow me in [Medium](https://medium.com/@ivantay2003) for my articles
