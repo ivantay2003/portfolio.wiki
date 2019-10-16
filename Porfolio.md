@@ -276,6 +276,14 @@ __MRT Trains RESTful API delay services (using NodeJS) -__ [Git](https://github.
 <br>
 Contact [Ivan](http://www.linkedln.ivantay.org) for demo on MRT Trains REST API
 
+
+
+<br><br><br>
+# Technical Articles Written by Ivan
+
+<br><br>
+Follow me in [Medium](https://medium.com/@ivantay2003) for my articles
+
 <br><br><br><br>
 I can be contacted by [Linkedin](http://www.linkedln.ivantay.org) or Skype : *tay.phones*
 
