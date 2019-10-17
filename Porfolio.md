@@ -244,7 +244,7 @@ Develop scripts validating general mobile application with RESTful API. Created 
 
 <br><br>
 __Coriander__ <br>
-Side hustle project. Abstraction libraries merged Appium and Selenium (web and mobile) and extend several functions. Used in several teams -[Git](https://github.com/ivantay2003/coriander)
+Ongoing side hustle project. Abstraction libraries merged Appium and Selenium (web and mobile) and extend several functions. Used in several teams -[Git](https://github.com/ivantay2003/coriander)
 
 <br>
 
