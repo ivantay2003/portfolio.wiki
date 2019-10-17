@@ -238,6 +238,18 @@ Develop scripts validating general mobile application with RESTful API. Created 
 
 
 <br><br><br>
+# Automation framework developed 
+
+
+
+<br><br>
+__Coriander__ <br>
+Side hustle project. Abstraction libraries merged Appium and Selenium (web and mobile) and extend several functions. Used in several teams -[Git](https://github.com/ivantay2003/coriander)
+
+<br>
+
+
+<br><br><br>
 # Development projects completed by Ivan (iOS / NodeJS / Machine Learning)
 
 
