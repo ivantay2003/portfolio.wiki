@@ -130,22 +130,27 @@ __Mobile automation on Google Map (iOS) 2/2 -__ [Video](https://youtu.be/8eRoVqh
 
 <br>
 
-__Protractor for Beginners : Setting up (1/4) -__ [Video](https://youtu.be/F4bq7ydyBVQ)
+__Protractor for Beginners : Setting up (1/4) -__ [Git](https://github.com/ivantay2003/Protractor_Beginner_Tutorial) | [Video](https://youtu.be/F4bq7ydyBVQ)
 
 
 <br>
 
-__Protractor for Beginners : Writing your first script (2/4) -__ [Video](https://youtu.be/KtYfRAvyYnw)
+__Protractor for Beginners : Writing your first script (2/4) -__ [Git](https://github.com/ivantay2003/Protractor_Beginner_Tutorial) | [Video](https://youtu.be/KtYfRAvyYnw)
 
 
 <br>
 
-__Protractor for Beginners : Jasmine Allure Report (3/4) -__ [Video](https://youtu.be/QEtTryuChBA)
+__Protractor for Beginners : Jasmine Allure Report (3/4) -__ [Git](https://github.com/ivantay2003/Protractor_Beginner_Tutorial) | [Video](https://youtu.be/QEtTryuChBA)
 
 
 <br>
 
-__Protractor for Beginners : Converting your scripts to Page Object Model (4/4) -__ [Video](https://youtu.be/yVLybkVrcJ4)
+__Protractor for Beginners : Converting your scripts to Page Object Model (4/4) -__ [Git](https://github.com/ivantay2003/Protractor_Beginner_Tutorial) | [Video](https://youtu.be/yVLybkVrcJ4)
+
+<br>
+
+__Appium (Python) : Switching from Native App to Web View ) -__ [Git](https://github.com/ivantay2003/AppiumPyContext) | [Video](https://youtu.be/BBuoH8RSPZI)
+
 
 
 <br>
