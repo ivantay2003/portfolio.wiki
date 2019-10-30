@@ -302,5 +302,5 @@ Contact [Ivan](http://www.linkedln.ivantay.org) for demo on MRT Trains REST API
 Follow me in [Medium](https://medium.com/@ivantay2003) for my articles
 
 <br><br><br><br>
-I can be contacted by [Linkedin](http://www.linkedln.ivantay.org) or Skype : *tay.phones*
+I can be contacted by [Linkedin](https://www.linkedin.com/in/ivantay/) or Skype : *tay.phones*
 
