@@ -149,7 +149,7 @@ __Protractor for Beginners : Converting your scripts to Page Object Model (4/4) 
 
 <br>
 
-__Appium (Python) : Switching from Native App to Web View ) -__ [Git](https://github.com/ivantay2003/AppiumPyContext) | [Video](https://youtu.be/BBuoH8RSPZI)
+__Appium (Python) : Switching from Native App to Web View -__ [Git](https://github.com/ivantay2003/AppiumPyContext) | [Video](https://youtu.be/BBuoH8RSPZI)
 
 
 
