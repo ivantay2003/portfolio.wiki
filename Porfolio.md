@@ -255,7 +255,7 @@ Sole developer for ongoing side hustle project. Abstraction libraries merged App
 
 
 <br><br><br>
-# Development projects completed by Ivan (iOS / NodeJS / Machine Learning)
+# Development projects completed by Ivan (iOS / NodeJS / ReactJS / Machine Learning)
 
 
 
