@@ -293,6 +293,12 @@ __MRT Trains RESTful API delay services (using NodeJS) -__ [Git](https://github.
 <br>
 Contact [Ivan](http://www.linkedln.ivantay.org) for demo on MRT Trains REST API
 
+<br>
+
+__Subway and Buses (SMRT / MRT ) downtime notification from social media -__ [Demo](https://transitdown.herokuapp.com/)
+<br>
+
+
 
 
 <br><br><br>
