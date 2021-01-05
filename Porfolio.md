@@ -303,6 +303,13 @@ __QR Code Text Generator -__ [Demo](https://ivantay2003.bitbucket.io/project/qrc
 
 <br>
 
+__Singapore NRIC Number Generator / Validator -__ [Demo](https://ivantay2003.bitbucket.io/project/nric-validate/index.html)
+
+<br>
+
+__School Intranet Teacher Portal (created for few Hong Kong schools)  -__ 
+<br>
+Contact [Ivan](http://www.linkedln.ivantay.org) for demo on School Intranet Portal
 
 
 <br><br><br>
