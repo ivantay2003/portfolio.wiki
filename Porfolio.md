@@ -311,6 +311,16 @@ __School Intranet Teacher Portal (created for few Hong Kong schools)  -__
 <br>
 Contact [Ivan](http://www.linkedln.ivantay.org) for demo on School Intranet Portal
 
+<br>
+
+__Web scraping example (providing legitimate services for scraping) -__ [Demo](https://populations.herokuapp.com/)
+
+<br>
+
+__Therapy sites. An example (created sites for a few counselling organisations using ReactJS) -__ [Demo](http://www.thetalktherapy.com/)
+
+<br>
+
 
 <br><br><br>
 # Technical Articles Contributions
