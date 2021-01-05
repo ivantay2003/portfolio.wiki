@@ -296,8 +296,12 @@ Contact [Ivan](http://www.linkedln.ivantay.org) for demo on MRT Trains REST API
 <br>
 
 __Subway and Buses (SMRT / MRT ) downtime notification from social media -__ [Demo](https://transitdown.herokuapp.com/)
+
 <br>
 
+__QR Code Text Generator -__ [Demo](https://ivantay2003.bitbucket.io/project/qrcode/index.html)
+
+<br>
 
 
 
