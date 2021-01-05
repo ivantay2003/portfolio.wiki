@@ -317,7 +317,7 @@ __Web scraping example (providing legitimate services for scraping) -__ [Demo](h
 
 <br>
 
-__Therapy sites. An example (created sites for a few counselling organisations using ReactJS) -__ [Demo](http://www.thetalktherapy.com/)
+__Therapy sites. A client site (created for a few counselling organisations using ReactJS) -__ [Demo](http://www.thetalktherapy.com/)
 
 <br>
 
