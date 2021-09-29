@@ -340,5 +340,5 @@ __Covid-19 Stats (ReactJS) with backend REST API (Node JS) -__ [Demo](https://co
 Follow me in [Medium](https://medium.com/@ivantay2003) for my articles
 
 <br><br><br><br>
-I can be contacted by [Linkedin](https://www.linkedin.com/in/ivantay/) or Skype : *tay.phones*
+I can be contacted by [Linkedin](https://www.linkedin.com/in/ivantay/) or [Ivan](mailto:linkedin@ivantay.org)
 
